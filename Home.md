@@ -1,4 +1,1 @@
-Welcome to the COSBAS-Server wiki!
-
-Here is a link I found that might be useful when setting up the SSL on the server
-http://static.springsource.com/projects/tc-server/6.0/admin/radmserverssl.html
+This entire project's [wiki](https://github.com/undecidables/Documentation/wiki) can be found on the [documentation repo](https://github.com/undecidables/Documentation).
